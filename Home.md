@@ -21,3 +21,4 @@
 
 * тест кейсы в файле test-cases.yml
 * тестирование по созданным ранее тест-кейса testing-report.yml
+* баги bugreports.yml
